@@ -1,4 +1,5 @@
 [Personal Github](https://github.com/jonathanc0101)
+[Work gitlab](https://gitlab.com/jonathanc0101)
 
 Just some random dude doing some not so random things. 
 
